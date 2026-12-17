@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Петербург без гида — пешие маршруты и карта для самостоятельных прогулок по Санкт-Петербургу</title>
+<meta name="description" content="Три готовых пеших маршрута по Петербургу от метро до метро и карта 32 мест с историями, интересными фактами и советами. Гуляйте по городу сами, без экскурсовода.">
+<link rel="canonical" href="https://andreevceo.github.io/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F2A40">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Петербург без гида">
+<meta property="og:title" content="Петербург без гида — пешие маршруты по Санкт-Петербургу">
+<meta property="og:description" content="Три готовых пеших маршрута по Петербургу от метро до метро и карта 32 мест с историями, интересными фактами и советами. Гуляйте по городу сами, без экскурсовода.">
+<meta property="og:url" content="https://andreevceo.github.io/">
+<meta property="og:image" content="https://andreevceo.github.io/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Петербург без гида", "url": "https://andreevceo.github.io/", "inLanguage": "ru"}, {"@type": "TouristTrip", "name": "Пеший маршрут «Парадный центр»", "description": "7,5 км, около 1 ч 45 мин пешком, старт м. «Адмиралтейская», финиш м. «Площадь Восстания».", "touristType": "Самостоятельные прогулки", "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Дворцовая площадь"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "ДЛТ"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Казанский собор"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "TouristAttraction", "name": "Гостиный двор"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "TouristAttraction", "name": "Гранд Отель Европа"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "TouristAttraction", "name": "Русский музей"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "TouristAttraction", "name": "Спас на Крови"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "TouristAttraction", "name": "Михайловский замок"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "TouristAttraction", "name": "Музей Фаберже"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "TouristAttraction", "name": "Московский вокзал"}}]}}, {"@type": "TouristTrip", "name": "Пеший маршрут «Острова и каналы»", "description": "8,2 км, около 1 ч 54 мин пешком, старт м. «Горный институт», финиш Мариинский театр.", "touristType": "Самостоятельные прогулки", "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Горный институт"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "Дворец Меншикова"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Кунсткамера"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "TouristAttraction", "name": "Сенат и Синод"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "TouristAttraction", "name": "Гостиница «Астория»"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "TouristAttraction", "name": "Новая Голландия"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "TouristAttraction", "name": "Мариинский театр"}}]}}, {"@type": "TouristTrip", "name": "Пеший маршрут «Новый Петербург»", "description": "6,2 км, около 1 ч 25 мин пешком, старт м. «Беговая», финиш м. «Зенит».", "touristType": "Самостоятельные прогулки", "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Лахта-центр"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "Парк 300-летия"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Стадион «Газпром Арена»"}}]}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:light dark;--neva:#0F2A40;--deep:#0A1E2E;--ochre:#E3B23C;--gold:#C9A24A;--terra:#C8643B;--bg:light-dark(#EEF0EF,#0C1A26);--paper:light-dark(#FFFFFF,#12253A);--ink:light-dark(#14222E,#EDEFF0);--body:light-dark(#3E4B57,#B8C3CC);--muted:light-dark(#66727D,#8A99A6);--line:light-dark(#D3D8DA,#24394D);--r1:#C8643B;--r2:#2D6CA3;--r3:#3F8F7A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 'Golos Text',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(36px,5vw,60px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,9vw,120px) 0}
+.lead{font-size:18px;color:var(--body);max-width:620px;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:3px;border:0;font:600 16px 'Golos Text',sans-serif;cursor:pointer;text-decoration:none;transition:background .2s,color .2s,box-shadow .2s}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.cornice{height:9px;border-top:1px solid currentColor;border-bottom:3px double currentColor;opacity:.35;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:1000;transition:background .35s}
+nav.solid{background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:68px;color:#fff}
+.logo{display:flex;align-items:center;gap:12px;font:22px Forum,serif;text-decoration:none;white-space:nowrap}
+nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{display:block;padding:10px 14px;text-decoration:none;font-weight:500;font-size:15px;color:#E4E9ED;border-bottom:1px solid transparent}
+nav ul a:hover{border-color:var(--ochre);color:#fff}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid #ffffff40;border-radius:3px;background:transparent;color:#fff;cursor:pointer}
+@media(max-width:860px){nav ul{display:none;position:absolute;top:68px;left:12px;right:12px;flex-direction:column;background:var(--deep);padding:8px;box-shadow:0 20px 40px #0007}nav ul.open{display:flex}.burger{display:block}}
+</style>
+<nav id="nav">
+<div class="wrap">
+<a class="logo" href="#top"><svg width="22" height="34" viewBox="0 0 22 34" aria-hidden="true"><path d="M11 0l1.6 14h-3.2z" fill="#C9A24A"/><rect x="7" y="14" width="8" height="5" fill="#C9A24A"/><rect x="3" y="19" width="16" height="13" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M7 32v-7h3v7M12 32v-7h3v7" stroke="#fff" stroke-width="1.4" fill="none"/></svg>Петербург без гида</a>
+<button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M2 5h16M2 10h16M2 15h16" stroke="#fff" stroke-width="1.8"/></svg></button>
+<ul id="menu">
+<li><a href="#map">Карта</a></li>
+<li><a href="#routes">Маршруты</a></li>
+<li><a href="#places">Места</a></li>
+<li><a href="#how">Как гулять</a></li>
+<li><a href="#help">Помощь</a></li>
+</ul>
+</div>
+</nav>
+
+<style>
+#top{position:relative;height:100svh;min-height:600px;max-height:1100px;color:#fff;overflow:hidden;background:#20436a url(hero-s.jpg) 55% 40%/cover no-repeat}
+#photo,#birds{position:absolute;inset:0;width:100%;height:100%;display:block}
+#top::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 45% at 18% 24%,#0A1E2E80,#0A1E2E00 70%),linear-gradient(180deg,#0A1E2E80 0%,#0A1E2E00 18%,#0A1E2E00 62%,#0A1E2Eb3 84%,#0A1E2Ee6 100%);pointer-events:none}
+.hero{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding-top:clamp(100px,14vh,160px);padding-bottom:clamp(30px,5vh,56px)}
+.hero h1{font-size:clamp(52px,9.5vw,132px);letter-spacing:.01em;text-shadow:0 2px 30px #0A1E2E80}
+.hero .lead{color:#fff;font-size:clamp(17px,1.5vw,20px);max-width:520px;margin-top:16px;text-shadow:0 1px 12px #0A1E2Eb0}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn.gold{background:var(--ochre);color:#14222E}
+.btn.gold:hover{background:#F0C55A}
+.btn.line{color:#fff;box-shadow:inset 0 0 0 1px #ffffffa0;background:#0A1E2E40}
+.btn.line:hover{background:#ffffff1f}
+.facts{display:flex;flex-wrap:wrap;gap:0;margin-top:36px;border-top:1px solid #ffffff40;max-width:820px}
+.facts div{padding:14px 28px 0 0;margin-right:28px;border-right:1px solid #ffffff2e}
+.facts div:last-child{border:0}
+.facts b{font:clamp(26px,3vw,36px)/1.1 Forum,serif;display:block}
+.facts span{font-size:14px;color:#C5D0D9}
+.credit{position:absolute;right:clamp(16px,4vw,40px);bottom:10px;z-index:2;font-size:12px;color:#ffffffb0;text-align:right;text-shadow:0 1px 4px #0008}
+.credit a{color:inherit}
+@media(max-width:700px){.facts b{font-size:24px}.facts span{font-size:13px}.facts div{padding-right:10px;margin-right:10px}.facts{margin-top:24px}.credit{bottom:4px;font-size:10px}.hero .lead{font-size:16px}}
+</style>
+<header id="top">
+<canvas id="photo" aria-hidden="true"></canvas>
+<canvas id="birds" aria-hidden="true"></canvas>
+<p class="credit">Английская набережная и Исаакиевский собор<br>Фото: <a href="https://commons.wikimedia.org/wiki/File:Spb_06-2012_English_Embankment_01.jpg">A.Savin</a>, Wikimedia Commons, CC BY-SA 3.0</p>
+<div class="wrap hero">
+<div><h1>Петербург<br>без гида</h1>
+<p class="lead">Атлас для самостоятельных прогулок: 32 места, три пеших маршрута от метро до метро и истории, которые обычно рассказывает экскурсовод.</p></div>
+<div><div class="cta">
+<a class="btn gold" href="#routes">Выбрать маршрут</a>
+<a class="btn line" href="#map">Открыть карту</a>
+</div>
+<div class="facts">
+<div><b>32</b><span>места</span></div>
+<div><b>3</b><span>маршрута</span></div>
+<div><b>21,9 км</b><span>пешком</span></div>
+<div><b>до 2 ч</b><span>на прогулку</span></div>
+</div></div>
+</div>
+</header>
+
+<style>
+.fence{display:block;width:100%;height:46px;color:var(--ink);opacity:.9}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:32px}
+.mapbox{display:grid;grid-template-columns:340px minmax(0,1fr);background:var(--paper);border:1px solid var(--line);box-shadow:0 30px 60px -36px #0F2A4080}
+.side{padding:22px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:20px;max-height:680px;overflow:auto}
+.side h3{font-size:22px;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 13px;border-radius:2px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 14px 'Golos Text',sans-serif;cursor:pointer}
+.chip i{width:11px;height:11px;border-radius:50%;flex:none}
+#layers .chip[aria-pressed=false]{opacity:.4;text-decoration:line-through}
+.rbtn{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--c);background:transparent;color:var(--ink);font:600 15px 'Golos Text',sans-serif;text-align:left;cursor:pointer;margin-bottom:8px}
+.rbtn b{font:24px Forum,serif;color:var(--c);width:26px;text-align:center;flex:none}
+.rbtn small{display:block;color:var(--muted);font-weight:400;font-size:13px}
+.rbtn[aria-pressed=true]{background:color-mix(in srgb,var(--c) 12%,transparent)}
+#lmap{height:680px;background:#E4E4E1}
+.info{border-top:1px solid var(--line);padding-top:16px}
+.info .g{font-size:13px;font-weight:600;color:var(--muted)}
+.info h4{font:28px/1.1 Forum,serif;margin:6px 0 4px}
+.info .addr{font-size:14px;color:var(--muted);margin:0 0 10px}
+.info p{margin:0 0 10px;color:var(--body);font-size:15px}
+.info p b,.place details p b{color:var(--ink);font-weight:600}
+.src{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+.empty{color:var(--muted);font-size:15px}
+.pin{width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #fff;box-shadow:0 3px 8px #0005}
+.pin.on{outline:3px solid var(--ochre);outline-offset:2px}
+.stop{width:26px;height:26px;border-radius:50%;color:#fff;border:2px solid #fff;display:grid;place-items:center;font:600 12px 'Golos Text',sans-serif;box-shadow:0 3px 8px #0005}
+.leaflet-container{font-family:'Golos Text',sans-serif}
+.leaflet-tooltip{font:500 13px 'Golos Text',sans-serif;border-radius:2px}
+.mapnote{font-size:13px;color:var(--muted);margin-top:12px}
+@media(max-width:900px){.mapbox{grid-template-columns:1fr}.side{order:2;border-right:0;border-top:1px solid var(--line);max-height:none}#lmap{height:62vh;min-height:380px}}
+</style>
+<section id="map">
+<div class="wrap">
+<div class="head">
+<div><h2>Карта атласа</h2>
+<p class="lead">Пять слоёв и три маршрута на одной карте. Нажмите на точку — рядом откроется история места.</p></div>
+<a class="btn" style="background:var(--neva);color:#fff" href="https://www.google.com/maps/d/viewer?mid=1nVM2RqYoKS_kXcql0ShFl-hugjX8aGE">Открыть в Google Картах</a>
+</div>
+<div class="mapbox">
+<aside class="side">
+<div><h3>Слои</h3><div class="chips" id="layers"></div></div>
+<div><h3>Маршруты</h3><div id="rlist"></div></div>
+<div class="info" id="info"><p class="empty">Выберите точку на карте или маршрут.</p></div>
+</aside>
+<div id="lmap" role="region" aria-label="Карта Санкт-Петербурга"></div>
+</div>
+<p class="mapnote">Основа карты: Esri World Light Gray, © участники OpenStreetMap. Время ходьбы — по расчёту Google Карт.</p>
+</div>
+</section>
+
+<style>
+#routes{background:var(--neva);color:#fff;position:relative}
+#routes .lead{color:#C3CED8}
+#routes .fence{color:#fff;opacity:.5;margin-bottom:clamp(36px,5vw,56px)}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid #ffffff30}
+.route{padding:30px 28px 32px;display:flex;flex-direction:column;border-right:1px solid #ffffff30}
+.route:last-child{border-right:0}
+.route .num{font:64px/1 Forum,serif;color:var(--c)}
+.route h3{font-size:clamp(28px,2.6vw,36px);margin:8px 0 16px}
+.rf{display:flex;gap:24px;margin-bottom:22px;font-size:14px;color:#AFBCC8}
+.rf b{display:block;font:26px/1.1 Forum,serif;color:#fff}
+.route ol{list-style:none;margin:0 0 26px;padding:0;flex:1}
+.route li{position:relative;padding:0 0 11px 28px;font-size:15px;color:#DCE3E9}
+.route li::before{content:"";position:absolute;left:5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--neva);box-shadow:0 0 0 2px var(--c)}
+.route li:not(:last-child)::after{content:"";position:absolute;left:9px;top:19px;bottom:0;width:1px;background:#ffffff40}
+.route li.end{color:#fff;font-weight:600}
+.route li.end::before{background:var(--c)}
+.route .btn{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px var(--c);align-self:flex-start}
+.route .btn:hover{background:var(--c)}
+.tip{margin-top:28px;color:#AFBCC8;font-size:15px}
+@media(max-width:960px){.rgrid{grid-template-columns:1fr}.route{border-right:0;border-bottom:1px solid #ffffff30;padding-inline:0}}
+</style>
+<section id="routes">
+<div class="wrap">
+<h2>Три прогулки от метро до метро</h2>
+<p class="lead">Каждый маршрут меньше двух часов ходьбы без остановок. С музеями, кофе и фотографиями закладывайте полдня.</p>
+<div class="rgrid" id="rgrid"><article class="route" style="--c:#D9733F"><span class="num">I</span><h3>Парадный центр</h3>
+<div class="rf"><div><b>7,5 км</b>длина</div><div><b>1 ч 45 мин</b>пешком</div><div><b>10</b>мест</div></div>
+<ol><li class="end">Старт: м. «Адмиралтейская»</li><li>Дворцовая площадь</li><li>ДЛТ</li><li>Казанский собор</li><li>Гостиный двор</li><li>Гранд Отель Европа</li><li>Русский музей</li><li>Спас на Крови</li><li>Михайловский замок</li><li>Музей Фаберже</li><li>Московский вокзал</li><li class="end">Финиш: м. «Площадь Восстания»</li></ol>
+<button class="btn" data-route="r1">Показать на карте</button></article><article class="route" style="--c:#5B9BD5"><span class="num">II</span><h3>Острова и каналы</h3>
+<div class="rf"><div><b>8,2 км</b>длина</div><div><b>1 ч 54 мин</b>пешком</div><div><b>7</b>мест</div></div>
+<ol><li class="end">Старт: м. «Горный институт»</li><li>Горный институт</li><li>Дворец Меншикова</li><li>Кунсткамера</li><li>Сенат и Синод</li><li>Гостиница «Астория»</li><li>Новая Голландия</li><li class="end">Финиш: Мариинский театр</li></ol>
+<button class="btn" data-route="r2">Показать на карте</button></article><article class="route" style="--c:#5DB39A"><span class="num">III</span><h3>Новый Петербург</h3>
+<div class="rf"><div><b>6,2 км</b>длина</div><div><b>1 ч 25 мин</b>пешком</div><div><b>3</b>мест</div></div>
+<ol><li class="end">Старт: м. «Беговая»</li><li>Лахта-центр</li><li>Парк 300-летия</li><li>Стадион «Газпром Арена»</li><li class="end">Финиш: м. «Зенит»</li></ol>
+<button class="btn" data-route="r3">Показать на карте</button></article></div>
+<p class="tip">Длина и время рассчитаны в Google Картах для пешехода, без учёта остановок.</p>
+</div>
+</section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:32px 0 28px}
+.search{flex:1 1 260px;max-width:360px;position:relative}
+.search input{width:100%;min-height:48px;border-radius:2px;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:0 16px 0 44px;font:16px 'Golos Text',sans-serif}
+.search svg{position:absolute;left:15px;top:15px;color:var(--muted)}
+#pf .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.place{background:var(--paper);padding:22px 22px 18px;display:flex;flex-direction:column;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--muted)}
+.tag i{width:9px;height:9px;border-radius:50%}
+.place h3{font-size:27px;line-height:1.05}
+.place p{margin:0;color:var(--body);font-size:15px}
+.place details{margin-top:auto;padding-top:6px}
+.place summary{cursor:pointer;font-weight:600;color:var(--terra);min-height:36px;display:flex;align-items:center;list-style:none}
+.place summary::-webkit-details-marker{display:none}
+.place details p{margin-bottom:8px}
+.place .go{background:none;border:0;padding:0;font:500 14px 'Golos Text',sans-serif;color:var(--muted);cursor:pointer;min-height:32px;text-align:left}
+.place .go:hover{color:var(--ink);text-decoration:underline}
+.count{color:var(--muted);font-size:15px}
+</style>
+<section id="places">
+<div class="wrap">
+<h2>Тридцать два места</h2>
+<p class="lead">От первого музея России до самого высокого небоскрёба Европы. В каждой карточке — история, факт, что посмотреть, совет и источник.</p>
+<div class="tools">
+<label class="search"><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.8"/></svg><input id="q" type="search" placeholder="Найти место" aria-label="Поиск по местам"></label>
+<div class="chips" id="pf"></div>
+<span class="count" id="count">32 из 32</span>
+</div>
+<div class="pgrid" id="pgrid"><article class="place"><span class="tag"><i style="background:#7E4A8C"></i>Гостиницы и торговля</span>
+<h3>ТРК «Галерея»</h3><p>Один из самых больших торговых центров в историческом центре Петербурга: больше 300 магазинов, кинотеатр, рестораны и фудкорт под общей стеклянной крышей. Открыт 25 ноября 2010 года.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> «Галерею» построили на месте знаменитой «Ямы» — огромного котлована у Московского вокзала, который много лет стоял пустым. Классический фасад на Лиговском проспекте сделан так, чтобы здание не спорило с соседними историческими домами.</p><p><b>Совет.</b> удобная точка, чтобы погреться, перекусить и зарядить телефон после маршрута «Парадный центр» — финиш маршрута в пяти минутах ходьбы.</p><p class="src">Лиговский проспект, 30А, Санкт-Петербург<br>Источник: ТРЦ «Галерея» — galeria.spb.ru</p></details>
+<button class="go" data-i="0">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#2D6CA3"></i>Транспорт и метро</span>
+<h3>Витебский вокзал</h3><p>Наследник первого вокзала России: в 1837 году отсюда отправился поезд по Царскосельской железной дороге — первой в стране. Нынешнее здание построено в 1904 году и считается одним из лучших образцов петербургского модерна.</p>
+<details><summary>Читать дальше</summary><p><b>Что посмотреть.</b> стоит заглянуть внутрь — здесь сохранились витражи, кованые лестницы, высокие залы ожидания и расписные потолки. Это один из самых красивых вокзалов страны, который часто снимают в кино.</p><p><b>Совет.</b> от станции метро «Пушкинская» до вокзала — пара минут пешком, выход прямо в здание.</p><p class="src">Загородный проспект, 52, Санкт-Петербург<br>Источник: Энциклопедия Санкт-Петербурга — encspb.ru</p></details>
+<button class="go" data-i="1">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#7E4A8C"></i>Гостиницы и торговля</span>
+<h3>Гостиница «Прибалтийская»</h3><p>Огромная гостиница на западном берегу Васильевского острова, построенная в 1978 году шведскими строителями на намытых у Финского залива землях. В советское время это была одна из самых современных гостиниц страны.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> до 1970-х годов на этом месте было мелководье залива — территорию специально намыли, чтобы город вышел к морю.</p><p><b>Что посмотреть.</b> из окон верхних этажей и с набережной рядом видно Финский залив, а летом здесь хорошо смотреть на закат.</p><p><b>Совет.</b> место далеко от метро, удобнее добраться на автобусе или такси.</p><p class="src">улица Кораблестроителей, 14, Санкт-Петербург<br>Источник: Энциклопедия Санкт-Петербурга — encspb.ru; Radisson Hotels — radissonhotels.com</p></details>
+<button class="go" data-i="2">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#7E4A8C"></i>Гостиницы и торговля</span>
+<h3>Гранд Отель Европа</h3><p>Одна из старейших и самых известных гостиниц Петербурга — работает с 1875 года, на углу Невского проспекта и Михайловской улицы. Фасад, выходящий на Михайловскую улицу, создан по проекту Карла Росси.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> в разные годы здесь останавливались композиторы, писатели, артисты и политики со всего мира; в советское время гостиница называлась «Европейская».</p><p><b>Что посмотреть.</b> красивый фасад и вид на площадь Искусств с Русским музеем, который открывается из конца Михайловской улицы.</p><p><b>Совет.</b> отсюда в двух минутах — Русский музей, Спас на Крови и станция метро «Невский проспект».</p><p class="src">Михайловская улица, 1/7, Санкт-Петербург<br>Источник: Гранд Отель Европа — grandhoteleurope.com; Энциклопедия Санкт-Петербурга — encspb.ru</p></details>
+<button class="go" data-i="3">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#7E4A8C"></i>Гостиницы и торговля</span>
+<h3>Астория</h3><p>Знаменитая гостиница, открытая в 1912 году по проекту шведско-русского архитектора Фёдора Лидваля. Стоит прямо напротив Исаакиевского собора — одного из главных символов города.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> «Астория» — пример северного модерна: сдержанный серый фасад, большие окна и строгий декор. За сто с лишним лет здесь жили многие известные гости города.</p><p><b>Что посмотреть.</b> фасад гостиницы, Исаакиевский собор и Исаакиевская площадь с памятником Николаю I.</p><p><b>Совет.</b> от «Астории» пять минут пешком до Медного всадника и Сенатской площади — следующей точки маршрута.</p><p class="src">Большая Морская улица, 39, Санкт-Петербург<br>Источник: Rocco Forte Hotels — roccofortehotels.com; Энциклопедия Санкт-Петербурга — encspb.ru</p></details>
+<button class="go" data-i="4">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#B8463C"></i>Площади, здания, театры</span>
+<h3>Дворцовая площадь и Александровская колонна</h3><p>Главная площадь Петербурга между Зимним дворцом (Эрмитажем) и дугой Главного штаба с триумфальной аркой. Здесь проходят парады, праздники и концерты.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> Александровская колонна высотой 47,5 метра установлена в 1834 году в честь победы над Наполеоном. Она ничем не прикреплена к основанию — гранитный монолит держится за счёт собственного веса.</p><p><b>Что посмотреть.</b> Зимний дворец, арку Главного штаба с колесницей Славы, здание Гвардейского штаба.</p><p><b>Совет.</b> лучшие фото — из-под арки Главного штаба, когда в проёме видна колонна и Зимний дворец.</p><p class="src">Дворцовая площадь, Санкт-Петербург<br>Источник: Государственный Эрмитаж — hermitagemuseum.org</p></details>
+<button class="go" data-i="5">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#D9962A"></i>Музеи и храмы</span>
+<h3>Казанский собор</h3><p>Один из крупнейших храмов Петербурга, построенный в 1801–1811 годах по проекту архитектора Андрея Воронихина. Полукруглая колоннада из 96 колонн напоминает собор Святого Петра в Риме.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> собор стал памятником победе в войне 1812 года. Здесь похоронен полководец Михаил Кутузов, а перед собором стоят памятники ему и Михаилу Барклаю-де-Толли. В соборе хранится список чудотворной Казанской иконы Божией Матери.</p><p><b>Что посмотреть.</b> колоннаду, бронзовые двери, сквер с фонтаном перед собором.</p><p><b>Совет.</b> собор действующий — вход свободный, но нужно соблюдать правила посещения храма.</p><p class="src">Казанская площадь, 2, Санкт-Петербург<br>Источник: Культура.РФ — culture.ru/institutes/12059/kazanskiy-kafedralniy-sobor</p></details>
+<button class="go" data-i="6">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#D9962A"></i>Музеи и храмы</span>
+<h3>Кунсткамера</h3><p>Первый музей России, основанный Петром I в 1714 году. Сегодня это Музей антропологии и этнографии имени Петра Великого: здесь рассказывают о жизни, быте и культуре народов всего мира.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> Пётр I собирал «кунсты» — редкости и диковинки, чтобы люди перестали верить в суеверия и начали изучать природу. Знаменитая анатомическая коллекция голландского учёного Фредерика Рюйша до сих пор хранится в музее.</p><p><b>Что посмотреть.</b> здание с башней на Университетской набережной, залы народов Японии, Индии, Америки и Африки.</p><p><b>Совет.</b> с набережной у Кунсткамеры открывается один из лучших видов на Неву и Зимний дворец.</p><p class="src">Университетская набережная, 3, Санкт-Петербург<br>Источник: Кунсткамера — kunstkamera.ru</p></details>
+<button class="go" data-i="7">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#B8463C"></i>Площади, здания, театры</span>
+<h3>Кресты</h3><p>Бывшая тюрьма на Арсенальной набережной, построенная в 1884–1892 годах по проекту архитектора Антония Томишко. Два корпуса из красного кирпича в плане похожи на кресты — отсюда название.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> в 2017 году заключённых перевели в новый изолятор в Колпине. В 2025 году комплекс купила компания «КВС», и в нём планируют открыть общественное пространство с гостиницей, ресторанами и галереями.</p><p><b>Что посмотреть.</b> здание с Арсенальной набережной и вид на Неву, Смольный собор и Литейный мост.</p><p><b>Совет.</b> сейчас внутрь не попасть — смотрите на комплекс снаружи.</p><p class="src">Арсенальная набережная, 7, Санкт-Петербург<br>Источник: Энциклопедия Санкт-Петербурга — encspb.ru; «Деловой Петербург» — dp.ru</p></details>
+<button class="go" data-i="8">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#D9962A"></i>Музеи и храмы</span>
+<h3>Русский музей</h3><p>Первый в стране государственный музей русского искусства, открытый в 1898 году. Главное здание — Михайловский дворец, построенный по проекту Карла Росси, одна из лучших работ архитектора.</p>
+<details><summary>Читать дальше</summary><p><b>Что посмотреть.</b> «Девятый вал» Ивана Айвазовского, «Последний день Помпеи» Карла Брюллова, «Бурлаки на Волге» Ильи Репина, работы Кандинского и Малевича. В собрании — русское искусство от икон до XX века.</p><p><b>Интересный факт.</b> у музея есть ещё несколько зданий, включая Михайловский замок и Мраморный дворец.</p><p><b>Совет.</b> на осмотр основных залов закладывайте хотя бы 2 часа; часы работы и билеты — на официальном сайте.</p><p class="src">Инженерная улица, 4, Санкт-Петербург<br>Источник: Государственный Русский музей — rusmuseum.ru</p></details>
+<button class="go" data-i="9">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#7E4A8C"></i>Гостиницы и торговля</span>
+<h3>ДЛТ</h3><p>Старейший универмаг Петербурга: здание в стиле модерн построено в 1908–1909 годах по проекту архитектора Эрнеста Вирриха. До революции здесь работал магазин Гвардейского экономического общества для офицеров, а название «Дом ленинградской торговли» появилось в 1935 году.</p>
+<details><summary>Читать дальше</summary><p><b>Что посмотреть.</b> огромный атриум со стеклянной крышей, старинные лестницы и фасад с большими окнами — внутрь можно зайти просто посмотреть.</p><p><b>Интересный факт.</b> в 2005–2012 годах здание полностью отреставрировали, сохранив исторические интерьеры.</p><p><b>Совет.</b> в ДЛТ есть кафе и чистые туалеты — хорошая остановка в середине маршрута.</p><p class="src">Большая Конюшенная улица, 21-23, Санкт-Петербург<br>Источник: ДЛТ — dlt.ru</p></details>
+<button class="go" data-i="10">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#B8463C"></i>Площади, здания, театры</span>
+<h3>Новая Голландия</h3><p>Рукотворный треугольный остров, появившийся в 1719 году, когда прокопали Крюков и Адмиралтейский каналы. Здесь хранили корабельный лес, а сам остров почти два века принадлежал Адмиралтейству.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> остров назвали в честь Голландии, где Пётр I учился кораблестроению, — каналы и верфи делали его похожим на Амстердам. Сегодня это один из самых любимых парков города.</p><p><b>Что посмотреть.</b> арку Новой Голландии над каналом, круглое здание «Бутылка», газон и пруд.</p><p><b>Совет.</b> летом здесь отдыхают на газоне и проходят фестивали, а зимой работает большой каток — расписание на сайте острова.</p><p class="src">набережная Адмиралтейского канала, 2, Санкт-Петербург<br>Источник: Новая Голландия — newhollandsp.ru</p></details>
+<button class="go" data-i="11">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#D9962A"></i>Музеи и храмы</span>
+<h3>Музей Фаберже</h3><p>Частный музей в Шуваловском дворце на набережной Фонтанки, открыт в 2013 году. В его коллекции — больше 4000 предметов декоративного искусства и ювелирных изделий.</p>
+<details><summary>Читать дальше</summary><p><b>Что посмотреть.</b> девять императорских пасхальных яиц, которые фирма Карла Фаберже делала для семьи последних российских императоров, — это крупнейшее собрание таких яиц в мире. Среди них знаменитое «Коронационное» яйцо.</p><p><b>Интересный факт.</b> внутри каждого императорского яйца был «сюрприз» — миниатюрная карета, курочка или другая крошечная драгоценная фигурка.</p><p><b>Совет.</b> билеты лучше покупать заранее на официальном сайте музея.</p><p class="src">набережная реки Фонтанки, 21, Санкт-Петербург<br>Источник: Музей Фаберже — fabergemuseum.ru</p></details>
+<button class="go" data-i="12">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#B8463C"></i>Площади, здания, театры</span>
+<h3>Мариинский театр</h3><p>Один из главных оперных и балетных театров мира. Историческое здание построено в 1860 году архитектором Альбертом Кавосом и названо в честь императрицы Марии Александровны.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> на этой сцене впервые поставили балеты Чайковского «Спящая красавица» и «Щелкунчик», здесь танцевали Анна Павлова, Галина Уланова и Рудольф Нуреев.</p><p><b>Что посмотреть.</b> бирюзово-белый фасад исторической сцены и современное здание Мариинского-2 через Крюков канал.</p><p><b>Совет.</b> даже без билета на спектакль приятно пройтись по Театральной площади вечером, когда здание подсвечено.</p><p class="src">Театральная площадь, 1, Санкт-Петербург<br>Источник: Мариинский театр — mariinsky.ru</p></details>
+<button class="go" data-i="13">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#3F8F7A"></i>Современный город</span>
+<h3>Лахта-центр</h3><p>Самый высокий небоскрёб Европы — 462 метра и 87 этажей. Строительство началось в 2012 году, а монтаж шпиля завершился в январе 2018 года. Здесь находится штаб-квартира «Газпрома», а также общественные пространства, планетарий и научно-образовательный центр.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> башня закручена по спирали и сужается кверху, напоминая пламя. Изначально небоскрёб хотели строить на Охте, напротив Смольного собора, но проект перенесли на берег Финского залива.</p><p><b>Что посмотреть.</b> башню с набережной и обзорную площадку на высоте около 360 метров.</p><p><b>Совет.</b> обзорную площадку и экскурсии нужно бронировать заранее на официальном сайте.</p><p class="src">Лахтинский проспект, 2, Санкт-Петербург<br>Источник: Лахта Центр — lakhta.center; РБК Недвижимость — realty.rbc.ru</p></details>
+<button class="go" data-i="14">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#3F8F7A"></i>Современный город</span>
+<h3>Зенит Арена</h3><p>Футбольный стадион на Крестовском острове, домашняя арена «Зенита». Официально называется «Газпром Арена». Построен в 2007–2017 годах по проекту японского архитектора Кисё Курокавы на месте старого стадиона имени Кирова.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> у стадиона раздвижная крыша и выкатное поле — газон можно выкатить наружу. Здесь проходили матчи Кубка конфедераций-2017, чемпионата мира 2018 и Евро-2020; на концертах помещается до 80 тысяч зрителей.</p><p><b>Что посмотреть.</b> стадион со стороны залива и вантовый Яхтенный мост.</p><p><b>Совет.</b> на территорию можно попасть на экскурсию — расписание на сайте стадиона.</p><p class="src">Футбольная аллея, 1, Санкт-Петербург<br>Источник: Большая российская энциклопедия — bigenc.ru/c/gazprom-arena-040c85</p></details>
+<button class="go" data-i="15">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#3F8F7A"></i>Современный город</span>
+<h3>Ледовый дворец</h3><p>Крытая арена на проспекте Пятилеток, построенная к чемпионату мира по хоккею 2000 года и вмещающая около 12 тысяч зрителей.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> с 2005 по 2024 год здесь была домашняя арена хоккейного клуба СКА, а потом команда переехала в новую «СКА Арену». Сегодня во дворце проходят хоккейные матчи, крупные концерты и шоу.</p><p><b>Что посмотреть.</b> здание арены и большой концерт, если совпадёт с поездкой.</p><p><b>Совет.</b> арена далеко от центра, удобнее всего ехать на метро до станции «Проспект Большевиков».</p><p class="src">проспект Пятилеток, 1, Санкт-Петербург<br>Источник: Энциклопедия Санкт-Петербурга — encspb.ru</p></details>
+<button class="go" data-i="16">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#D9962A"></i>Музеи и храмы</span>
+<h3>Михайловский замок</h3><p>Замок-крепость императора Павла I, построенный в 1797–1801 годах. Когда-то его со всех сторон окружали рвы с водой, а попасть внутрь можно было только по подъёмным мостам.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> Павел боялся заговора и строил замок как неприступную крепость, но прожил в нём всего около 40 дней — в марте 1801 года он был убит здесь заговорщиками. Позже в замке размещалось Инженерное училище, где учился Фёдор Достоевский.</p><p><b>Что посмотреть.</b> необычный кирпично-красный фасад, Воскресенские ворота и памятник Петру I перед замком.</p><p><b>Совет.</b> сейчас здесь филиал Русского музея — можно посмотреть парадные залы.</p><p class="src">Садовая улица, 2, Санкт-Петербург<br>Источник: Государственный Русский музей — rusmuseum.ru</p></details>
+<button class="go" data-i="17">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#D9962A"></i>Музеи и храмы</span>
+<h3>Дворец Меншикова</h3><p>Одно из первых каменных зданий Петербурга — дворец ближайшего соратника Петра I, светлейшего князя Александра Меншикова. Построен в 1710–1720-х годах и долго был самым роскошным домом города.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> здесь Пётр I устраивал ассамблеи и праздники, пока у него самого не было большого дворца.</p><p><b>Что посмотреть.</b> сейчас во дворце филиал Эрмитажа — комнаты, обитые голландскими изразцами, мебель и предметы петровской эпохи.</p><p><b>Совет.</b> это один из немногих интерьеров начала XVIII века, сохранившихся в городе, — понравится тем, кто любит историю Петра I.</p><p class="src">Университетская набережная, 15, Санкт-Петербург<br>Источник: Государственный Эрмитаж — hermitagemuseum.org</p></details>
+<button class="go" data-i="18">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#B8463C"></i>Площади, здания, театры</span>
+<h3>Сенат</h3><p>Здания Сената и Синода, соединённые торжественной аркой над Галерной улицей, — последняя крупная работа Карла Росси (1829–1834). Когда-то здесь заседали высшие государственные и церковные органы Российской империи.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> здания стоят на Сенатской площади, где в 1825 году произошло восстание декабристов, а рядом — знаменитый Медный всадник.</p><p><b>Что посмотреть.</b> арку со скульптурами, фасад, выходящий на площадь, и Медный всадник.</p><p><b>Совет.</b> сейчас здесь работают Конституционный суд России и Президентская библиотека имени Б. Н. Ельцина.</p><p class="src">Сенатская площадь, 1, Санкт-Петербург<br>Источник: Президентская библиотека — prlib.ru; Энциклопедия Санкт-Петербурга — encspb.ru</p></details>
+<button class="go" data-i="19">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#B8463C"></i>Площади, здания, театры</span>
+<h3>Горный институт</h3><p>Первый технический вуз России, основанный в 1773 году при Екатерине II. Сегодня это Санкт-Петербургский горный университет императрицы Екатерины II.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> главное здание построил Андрей Воронихин — автор Казанского собора. Портик из 12 колонн и скульптурные группы смотрят прямо на Неву и встречают корабли, входящие в город.</p><p><b>Что посмотреть.</b> фасад с набережной Лейтенанта Шмидта; в здании находится Горный музей — один из старейших минералогических музеев мира с огромной коллекцией камней.</p><p><b>Совет.</b> Горный музей работает по записи — экскурсию лучше бронировать заранее.</p><p class="src">21-я линия Васильевского острова, 2, Санкт-Петербург<br>Источник: Санкт-Петербургский горный университет — spmi.ru</p></details>
+<button class="go" data-i="20">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#2D6CA3"></i>Транспорт и метро</span>
+<h3>м. Горный институт</h3><p>Новая станция метро на Васильевском острове, открытая в конце 2024 года, с выходом на Большой проспект. Ближайшая станция к Горному университету и к старту маршрута «Острова и каналы».</p>
+<details><summary>Читать дальше</summary><p><b>Совет.</b> от выхода до Горного института несколько минут пешком по линиям Васильевского острова — по дороге можно рассмотреть старые доходные дома.</p><p class="src">станция метро Горный институт, Санкт-Петербург<br>Источник: Петербургский метрополитен — metro.spb.ru</p></details>
+<button class="go" data-i="21">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#2D6CA3"></i>Транспорт и метро</span>
+<h3>м. Площадь Восстания</h3><p>Одна из первых станций петербургского метро, открытая в 1955 году вместе с первой линией. Это одна из самых торжественных станций города с мраморными залами и барельефами.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> станция связана переходом со станцией «Маяковская» и выходит к Московскому вокзалу.</p><p><b>Совет.</b> здесь заканчивается маршрут «Парадный центр» — отсюда легко уехать в любую часть города.</p><p class="src">станция метро Площадь Восстания, Санкт-Петербург<br>Источник: Петербургский метрополитен — metro.spb.ru</p></details>
+<button class="go" data-i="22">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#2D6CA3"></i>Транспорт и метро</span>
+<h3>м. Василеостровская</h3><p>Станция на Васильевском острове, открытая в 1967 году. Наземный вестибюль выходит прямо на 7-ю линию.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> 6-я и 7-я линии рядом со станцией превращены в уютную пешеходную улицу с кафе, сквером и старинными домами.</p><p><b>Совет.</b> от станции удобно пройти пешком к стрелке Васильевского острова, Кунсткамере и Дворцу Меншикова.</p><p class="src">станция метро Василеостровская, Санкт-Петербург<br>Источник: Петербургский метрополитен — metro.spb.ru</p></details>
+<button class="go" data-i="23">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#2D6CA3"></i>Транспорт и метро</span>
+<h3>м. Адмиралтейская</h3><p>Самая глубокая станция петербургского метро — около 86 метров. Открыта в 2011 году.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> эскалаторы здесь такие длинные, что подъём занимает несколько минут — это одна из самых глубоких станций метро в мире.</p><p><b>Совет.</b> ближайшая станция к Эрмитажу, Дворцовой площади и Исаакиевскому собору — отсюда начинается маршрут «Парадный центр».</p><p class="src">станция метро Адмиралтейская, Санкт-Петербург<br>Источник: Петербургский метрополитен — metro.spb.ru</p></details>
+<button class="go" data-i="24">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#D9962A"></i>Музеи и храмы</span>
+<h3>Спас на Крови</h3><p>Храм Воскресения Христова, построенный в 1883–1907 годах на месте, где в 1881 году был смертельно ранен император Александр II. Архитектор — Альфред Парланд.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> внутри больше 7000 м² мозаик — это одна из крупнейших коллекций мозаик в Европе. Место ранения императора отмечено внутри храма особой сенью.</p><p><b>Что посмотреть.</b> разноцветные купола, мозаики на фасаде, интерьеры из яшмы, родонита и итальянского мрамора.</p><p><b>Совет.</b> сейчас храм — музей, билеты и часы работы есть на сайте; рядом Михайловский сад и сувенирный рынок.</p><p class="src">набережная канала Грибоедова, 2Б, Санкт-Петербург<br>Источник: Музейный комплекс «Исаакиевский собор» — cathedral.ru; Культура.РФ — culture.ru</p></details>
+<button class="go" data-i="25">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#2D6CA3"></i>Транспорт и метро</span>
+<h3>Московский вокзал</h3><p>Старейший из сохранившихся вокзалов Петербурга, построенный в 1851 году архитектором Константином Тоном — автором Храма Христа Спасителя в Москве. Почти такое же здание стоит в Москве — Ленинградский вокзал.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> отсюда идут поезда в Москву, в том числе скоростной «Сапсан», который доезжает примерно за 4 часа.</p><p><b>Что посмотреть.</b> фасад с часовой башней на площади Восстания и бюст Петра I в зале вокзала.</p><p><b>Совет.</b> финиш маршрута «Парадный центр» — отсюда рукой подать до метро и ТРК «Галерея».</p><p class="src">Невский проспект, 85, Санкт-Петербург<br>Источник: Энциклопедия Санкт-Петербурга — encspb.ru</p></details>
+<button class="go" data-i="26">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#2D6CA3"></i>Транспорт и метро</span>
+<h3>Пулково</h3><p>Главный аэропорт Петербурга, примерно в 20 км к югу от центра. Новый пассажирский терминал открыт в 2013 году.</p>
+<details><summary>Читать дальше</summary><p><b>Совет.</b> из аэропорта до центра удобнее всего доехать автобусом до станции метро «Московская», а дальше — на метро. Если прилетаете днём, можно сразу поехать в центр и начать с маршрута «Парадный центр».</p><p class="src">аэропорт Пулково, Санкт-Петербург<br>Источник: Аэропорт Пулково — pulkovoairport.ru</p></details>
+<button class="go" data-i="27">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#D9962A"></i>Музеи и храмы</span>
+<h3>Петергоф</h3><p>Дворцово-парковый ансамбль Петра I на берегу Финского залива, примерно в 30 км от центра. Его называют «русским Версалем» и «столицей фонтанов».</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> фонтаны Петергофа работают без насосов — вода приходит самотёком из возвышенности по системе каналов и прудов, построенной ещё в XVIII веке.</p><p><b>Что посмотреть.</b> Большой каскад с золотым Самсоном, Большой дворец, Нижний парк и Монплезир — любимый дворец Петра.</p><p><b>Совет.</b> фонтаны работают примерно с конца апреля по октябрь; летом сюда удобно добраться на «Метеоре» от Дворцовой набережной.</p><p class="src">Разводная улица, 2, Петергоф, Санкт-Петербург<br>Источник: ГМЗ «Петергоф» — peterhofmuseum.ru</p></details>
+<button class="go" data-i="28">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#3F8F7A"></i>Современный город</span>
+<h3>Парк 300-летия</h3><p>Парк на берегу Финского залива, заложенный в 2003 году к 300-летию Петербурга. Отсюда открывается вид на залив, Лахта-центр и стадион «Газпром Арена».</p>
+<details><summary>Читать дальше</summary><p><b>Что посмотреть.</b> набережную, колонну-маяк у воды и вид на закат над заливом.</p><p><b>Совет.</b> лучшее время — вечер: на закате Лахта-центр отражает солнце и очень красиво выглядит на фото. Летом в парке можно погулять у воды и посидеть на траве.</p><p class="src">Приморский проспект, 74, Санкт-Петербург<br>Источник: Энциклопедия Санкт-Петербурга — encspb.ru</p></details>
+<button class="go" data-i="29">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#3F8F7A"></i>Современный город</span>
+<h3>Ленинградский зоопарк</h3><p>Один из старейших и самый северный крупный зоопарк России, открыт в 1865 году в Александровском парке. Здесь живут около 2000 животных более чем 400 видов.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> зоопарк работал даже во время блокады Ленинграда. Сотрудница Евдокия Дашина спасла бегемотиху Красавицу, каждый день принося ей воду из Невы и растирая её кожу камфорным маслом.</p><p><b>Что посмотреть.</b> белых медведей, манулов, жирафов и «Экзотариум» с рептилиями и рыбами.</p><p><b>Совет.</b> зоопарк работает круглый год; рядом Петропавловская крепость — их удобно совместить в одну прогулку.</p><p class="src">Александровский парк, 1, Санкт-Петербург<br>Источник: Ленинградский зоопарк — spbzoo.ru</p></details>
+<button class="go" data-i="30">Показать на карте →</button></article><article class="place"><span class="tag"><i style="background:#7E4A8C"></i>Гостиницы и торговля</span>
+<h3>Гостиный двор</h3><p>Памятник архитектуры XVIII века, построенный в 1761–1785 годах по проекту французского архитектора Жана-Батиста Валлен-Деламота. Это одно из первых зданий русского классицизма.</p>
+<details><summary>Читать дальше</summary><p><b>Интересный факт.</b> «гостями» в старину называли купцов — отсюда и название. Почти двести лет здесь была главная торговая площадка города, а сейчас это универмаг. Здание занимает целый квартал между Невским проспектом, Садовой улицей, Ломоносова и Перинной линией.</p><p><b>Что посмотреть.</b> длинные аркады вдоль Невского — по периметру здание больше километра.</p><p><b>Совет.</b> в здание выходит вестибюль метро «Гостиный двор» — удобно сделать здесь перерыв.</p><p class="src">Невский проспект, 35, Санкт-Петербург<br>Источник: Большой Гостиный двор — bgd.ru</p></details>
+<button class="go" data-i="31">Показать на карте →</button></article></div>
+</div>
+</section>
+
+<style>
+#how{background:var(--paper);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:44px}
+.step{border-top:1px solid var(--ink);padding-top:16px}
+.step b{display:block;font:44px/1 Forum,serif;color:var(--gold);margin-bottom:10px}
+.step h3{font-size:26px;margin-bottom:8px}
+.step p{margin:0;color:var(--body);font-size:15px}
+.qr{display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin-top:48px;background:var(--neva);color:#fff;padding:28px}
+.qr img{width:132px;height:132px;background:#fff;padding:8px}
+.qr h3{font-size:32px;margin-bottom:6px}
+.qr p{margin:0;color:#C3CED8;max-width:560px}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+</style>
+<section id="how">
+<div class="wrap">
+<h2>Как гулять с атласом</h2>
+<p class="lead">Ничего не нужно устанавливать: атлас открывается в браузере телефона.</p>
+<div class="steps">
+<div class="step"><b>I</b><h3>Откройте карту</h3><p>По ссылке или QR-коду. Удобнее всего — в приложении Google Карты на телефоне.</p></div>
+<div class="step"><b>II</b><h3>Выберите маршрут</h3><p>Парадный центр, Острова и каналы или Новый Петербург — по настроению и времени.</p></div>
+<div class="step"><b>III</b><h3>Начните у метро</h3><p>Каждый маршрут начинается у станции метро и заканчивается рядом с ней.</p></div>
+<div class="step"><b>IV</b><h3>Читайте на ходу</h3><p>У каждой точки откройте карточку: история, что посмотреть, совет и источник.</p></div>
+</div>
+<div class="qr">
+<img src="qr.png" alt="QR-код со ссылкой на атлас в Google Моих картах">
+<div><h3>Атлас в кармане</h3><p>Наведите камеру телефона на код — откроется карта со всеми слоями и маршрутами. Сохраните её в Google Картах, и она всегда будет под рукой.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.about p{color:var(--body)}
+.meth{margin-top:28px;border-top:1px solid var(--line)}
+.meth>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.meth b{font:22px/1.2 Forum,serif}
+.meth span{color:var(--body);font-size:15px}
+.srcs{background:var(--paper);border:1px solid var(--line);padding:26px}
+.srcs h3{font-size:30px;margin-bottom:6px}
+.srcs h4{font:600 14px 'Golos Text',sans-serif;color:var(--muted);margin:18px 0 6px}
+.srcs ul{margin:0;padding-left:18px;color:var(--body);font-size:15px}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+@media(max-width:500px){.meth>div{grid-template-columns:1fr;gap:4px}}
+</style>
+<section id="about">
+<div class="wrap about">
+<div>
+<h2>О проекте</h2>
+<p class="lead">«Петербург без гида» — атлас для тех, кто хочет узнать город сам: в своём темпе, без экскурсионной группы и заученного текста. Мы отобрали места, которые стоит увидеть, проложили между ними пешие маршруты от метро и рассказали о каждом так, как рассказал бы хороший гид.</p>
+<p>Здесь есть и парадный Петербург с дворцами и соборами, и тихие острова с каналами, и новый город у Финского залива. Каждое описание проверено по официальным сайтам и энциклопедиям, а источник указан в конце карточки.</p>
+<p>Автор — Кирилл Андреев.</p>
+<div class="meth">
+<div><b>Места</b><span>32 точки на карте в пяти слоях: площади и здания, музеи и храмы, гостиницы и торговля, транспорт, современный город.</span></div>
+<div><b>Маршруты</b><span>Три пеших прогулки от метро до метро, каждая меньше двух часов ходьбы.</span></div>
+<div><b>Факты</b><span>Истории, детали и советы, сверенные с официальными источниками.</span></div>
+</div>
+</div>
+<div class="srcs">
+<h3>Источники</h3>
+<h4>Карта и маршруты</h4>
+<ul><li>Google Мои карты, Google Карты</li><li>OpenStreetMap</li></ul>
+<h4>Справочные издания</h4>
+<ul><li>Энциклопедия Санкт-Петербурга — encspb.ru</li><li>Большая российская энциклопедия — bigenc.ru</li><li>Культура.РФ — culture.ru</li></ul>
+<h4>Официальные сайты мест</h4>
+<ul><li>Эрмитаж, Русский музей, Кунсткамера, Мариинский театр, Музей Фаберже, Лахта Центр, Исаакиевский собор, ГМЗ «Петергоф», Горный университет, Президентская библиотека, Петербургский метрополитен, Ленинградский зоопарк и другие</li></ul>
+</div>
+</div>
+</section>
+
+<style>
+#help{background:var(--deep);color:#fff}
+#help .fence{color:#fff;opacity:.45;margin-bottom:clamp(36px,5vw,56px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:40px}
+.mail{border:1px solid #ffffff30;padding:20px 22px;margin-bottom:10px}
+.mail span{display:block;font-size:14px;color:#9FAEBB}
+.mail a{font:clamp(24px,3vw,32px)/1.2 Forum,serif;text-decoration:none;word-break:break-all}
+.sample{font-size:13px;color:#8D9CA9;margin:0 0 24px}
+.faq details{border-bottom:1px solid #ffffff26}
+.faq summary{cursor:pointer;min-height:54px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;font-size:17px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 28px 'Golos Text';color:var(--ochre);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 16px;color:#C3CED8}
+form{border:1px solid #ffffff30;padding:26px;display:grid;gap:14px}
+form h3{font-size:32px}
+label.f{display:grid;gap:6px;font-weight:500;font-size:15px;color:#DCE3E9}
+.f input,.f select,.f textarea{width:100%;min-height:48px;border-radius:2px;border:1px solid #ffffff38;background:#06131D;color:#fff;padding:12px 14px;font:16px 'Golos Text',sans-serif}
+.f textarea{min-height:120px;resize:vertical}
+form .btn{background:var(--ochre);color:#14222E;justify-self:start}
+#fmsg{margin:0;color:var(--ochre);min-height:1.5em}
+@media(max-width:900px){.hgrid{grid-template-columns:1fr}}
+</style>
+<section id="help">
+<div class="wrap">
+<h2>Помощь и обратная связь</h2>
+<p class="lead" style="color:#C3CED8">Нашли ошибку, неработающую точку или хотите предложить новое место — напишите.</p>
+<div class="hgrid">
+<div>
+<div class="mail"><span>Почта для вопросов</span><a href="mailto:help@spb-bez-gida.ru">help@spb-bez-gida.ru</a></div>
+<p class="sample">Пример адреса — почта пока не подключена.</p>
+<div class="faq">
+<details><summary>Нужно ли что-то устанавливать?</summary><p>Нет. Атлас работает в браузере, а удобнее всего — в приложении Google Карты: там видно, где вы находитесь на маршруте.</p></details>
+<details><summary>Можно ли идти маршрут в другом порядке?</summary><p>Да. Точки пронумерованы для удобства, но маршрут можно начать с любой точки или пройти частично.</p></details>
+<details><summary>Работает ли карта без интернета?</summary><p>Сохраните карту в Google Картах и скачайте офлайн-карту района заранее. Описания мест лучше открыть до выхода, пока есть связь.</p></details>
+<details><summary>Откуда информация о местах?</summary><p>С официальных сайтов музеев, театров и других объектов, а также из Энциклопедии Санкт-Петербурга и Большой российской энциклопедии. Источник указан в конце каждой карточки.</p></details>
+<details><summary>Где узнать часы работы и цены?</summary><p>На официальных сайтах мест. В атласе мы их не указываем, чтобы информация не устаревала.</p></details>
+</div>
+</div>
+<form id="form">
+<h3>Написать сообщение</h3>
+<label class="f">Имя<input id="fname" name="name" autocomplete="name" required></label>
+<label class="f">Почта для ответа<input id="femail" name="email" type="email" autocomplete="email" required></label>
+<label class="f">Тема<select id="ftopic" name="topic"><option>Ошибка в описании</option><option>Предложить новое место</option><option>Проблема с картой</option><option>Другое</option></select></label>
+<label class="f">Сообщение<textarea id="ftext" name="message" required></textarea></label>
+<button class="btn" type="submit">Отправить</button>
+<p id="fmsg" role="status"></p>
+</form>
+</div>
+</div>
+</section>
+
+<style>
+footer{background:#06131D;color:#8D9CA9;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer b{color:#fff;font:24px Forum,serif}
+footer a{color:inherit}
+</style>
+<footer>
+<div class="wrap">
+<div><b>Петербург без гида</b><br>Атлас для самостоятельных прогулок, 2026</div>
+<div>Основа карты: Esri, © участники OpenStreetMap<br>Фото на обложке: A.Savin, Wikimedia Commons, CC BY-SA 3.0<br>Факты проверены 17.12.2026 по официальным источникам</div>
+</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GROUPS=[['Площади, здания, театры','#B8463C'],['Музеи и храмы','#D9962A'],['Гостиницы и торговля','#7E4A8C'],['Транспорт и метро','#2D6CA3'],['Современный город','#3F8F7A']];
+const gc=g=>(GROUPS.find(x=>x[0]===g)||[0,'#777'])[1];
+const ROMAN=['I','II','III'];
+const ROUTES=[
+ {id:'r1',c:'#D9733F',name:'Парадный центр',km:'7,5',t:'1 ч 45 мин',n:10,from:'м. «Адмиралтейская»',to:'м. «Площадь Восстания»',
+  stops:['Дворцовая площадь и Александровская колонна','ДЛТ','Казанский собор','Гостиный двор','Гранд Отель Европа','Русский музей','Спас на Крови','Михайловский замок','Музей Фаберже','Московский вокзал']},
+ {id:'r2',c:'#5B9BD5',name:'Острова и каналы',km:'8,2',t:'1 ч 54 мин',n:7,from:'м. «Горный институт»',to:'Мариинский театр',
+  stops:['Горный институт','Дворец Меншикова','Кунсткамера','Сенат','Астория','Новая Голландия','Мариинский театр']},
+ {id:'r3',c:'#5DB39A',name:'Новый Петербург',km:'6,2',t:'1 ч 25 мин',n:3,from:'м. «Беговая»',to:'м. «Зенит»',
+  stops:['Лахта-центр','Парк 300-летия','Зенит Арена']}
+];
+const short={'Дворцовая площадь и Александровская колонна':'Дворцовая площадь','Сенат':'Сенат и Синод','Астория':'Гостиница «Астория»','Зенит Арена':'Стадион «Газпром Арена»'};
+
+/* fence ornament (cast-iron grille) */
+const fence=`<svg class="fence" viewBox="0 0 1240 46" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="fp" width="40" height="46" patternUnits="userSpaceOnUse"><path d="M20 2l3 7h-6zM20 9v37M0 16h40M0 42h40" stroke="currentColor" stroke-width="1.3" fill="none"/><circle cx="0" cy="29" r="7" stroke="currentColor" stroke-width="1.1" fill="none"/><circle cx="40" cy="29" r="7" stroke="currentColor" stroke-width="1.1" fill="none"/></pattern></defs><rect width="1240" height="46" fill="url(#fp)"/></svg>`;
+document.querySelectorAll('#routes .wrap,#help .wrap').forEach(w=>w.insertAdjacentHTML('afterbegin',fence));
+
+/* nav */
+const nav=$('#nav'),menu=$('#menu'),burger=$('#burger');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',e=>{if(e.target.tagName==='A')menu.classList.remove('open')});
+
+const paras=d=>d.split('\n').map(l=>{const m=l.match(/^(Интересный факт|Что посмотреть|Совет):\s*(.*)$/);return m?`<p><b>${m[1]}.</b> ${esc(m[2])}</p>`:`<p>${esc(l)}</p>`}).join('');
+const first=d=>d.split('\n')[0];
+
+/* route cards */
+$('#rgrid').innerHTML=ROUTES.map((r,i)=>{const last=r.stops[r.stops.length-1];return `<article class="route" style="--c:${r.c}"><span class="num">${ROMAN[i]}</span><h3>${r.name}</h3>
+<div class="rf"><div><b>${r.km} км</b>длина</div><div><b>${r.t}</b>пешком</div><div><b>${r.n}</b>мест</div></div>
+<ol><li class="end">Старт: ${r.from}</li>${r.stops.map((s,k)=>{const fin=k===r.stops.length-1&&r.to===s;return `<li${fin?' class="end"':''}>${fin?'Финиш: ':''}${esc(short[s]||s)}</li>`}).join('')}${r.to===last?'':`<li class="end">Финиш: ${r.to}</li>`}</ol>
+<button class="btn" data-route="${r.id}">Показать на карте</button></article>`}).join('');
+
+/* places */
+let PTS=[],active=new Set(GROUPS.map(g=>g[0])),pfilter='all';
+$('#pf').innerHTML=[['all','Все','#14222E'],...GROUPS.map(g=>[g[0],g[0],g[1]])].map(([v,l,c])=>`<button class="chip" data-v="${esc(v)}" aria-pressed="${v==='all'}"><i style="background:${c}"></i>${esc(l)}</button>`).join('');
+const renderPlaces=()=>{const q=$('#q').value.trim().toLowerCase();
+ const list=PTS.filter(p=>(pfilter==='all'||p.g===pfilter)&&(!q||(p.n+' '+p.d+' '+p.a).toLowerCase().includes(q)));
+ $('#count').textContent=list.length+' из '+PTS.length;
+ $('#pgrid').innerHTML=list.map(p=>`<article class="place"><span class="tag"><i style="background:${gc(p.g)}"></i>${esc(p.g)}</span>
+<h3>${esc(p.n)}</h3><p>${esc(first(p.d))}</p>
+<details><summary>Читать дальше</summary>${paras(p.d.split('\n').slice(1).join('\n'))}<p class="src">${esc(p.a)}<br>Источник: ${esc(p.s)}</p></details>
+<button class="go" data-i="${PTS.indexOf(p)}">Показать на карте →</button></article>`).join('')||'<p class="empty" style="padding:20px;background:var(--paper)">Ничего не нашлось.</p>';};
+$('#pf').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;pfilter=b.dataset.v;$('#pf').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPlaces()});
+$('#q').addEventListener('input',renderPlaces);
+addEventListener('claude:export',e=>e.detail.setRows('#pgrid',PTS.map(p=>({'Место':p.n,'Слой':p.g,'Адрес':p.a,'Описание':p.d,'Источник':p.s}))));
+
+/* map */
+let map,markers=[],rlayers={},curRoute=null,GEOM={};
+const info=$('#info');
+const showInfo=i=>{const p=PTS[i];markers.forEach((m,j)=>m.getElement()?.querySelector('.pin')?.classList.toggle('on',j===i));
+ info.innerHTML=`<span class="g" style="color:${gc(p.g)}">● ${esc(p.g)}</span><h4>${esc(p.n)}</h4><p class="addr">${esc(p.a)}</p>${paras(p.d)}<p class="src">Источник: ${esc(p.s)}</p>`;
+ if(innerWidth<900)info.scrollIntoView({behavior:'smooth',block:'nearest'});};
+const initMap=OV=>{
+ if(!window.L){$('#lmap').innerHTML='<p class="empty" style="padding:20px">Карта не загрузилась. Откройте атлас в Google Картах.</p>';return}
+ const all=L.latLngBounds(OV[0].b);
+ map=L.map('lmap',{attributionControl:false,minZoom:10,maxZoom:17,maxBounds:all.pad(.05),zoomSnap:.5,scrollWheelZoom:false}).setView([59.94,30.3],12);
+ map.on('click',()=>map.scrollWheelZoom.enable());
+ OV.forEach(o=>L.imageOverlay(o.f,o.b,{interactive:false}).addTo(map));
+ PTS.forEach((p,i)=>{const m=L.marker(p.ll,{icon:L.divIcon({className:'',html:`<div class="pin" style="background:${gc(p.g)}"></div>`,iconSize:[28,28],iconAnchor:[4,25]}),title:p.n,alt:p.n}).bindTooltip(p.n,{direction:'top',offset:[10,-24]}).on('click',()=>showInfo(i));m.addTo(map);markers.push(m)});
+ ROUTES.forEach(r=>{const g=L.layerGroup(),line=GEOM[r.id];
+  L.polyline(line,{color:'#fff',weight:9,opacity:.9}).addTo(g);L.polyline(line,{color:r.c,weight:5}).addTo(g);
+  r.stops.forEach((s,k)=>{const p=PTS.find(x=>x.n===s);if(p)L.marker(p.ll,{icon:L.divIcon({className:'',html:`<div class="stop" style="background:${r.c}">${k+1}</div>`,iconSize:[26,26]}),zIndexOffset:1000}).on('click',()=>showInfo(PTS.indexOf(p))).addTo(g)});
+  [[line[0],'Старт'],[line[line.length-1],'Финиш']].forEach(([ll,t])=>L.marker(ll,{icon:L.divIcon({className:'',html:`<div class="stop" style="background:#0F2A40;width:auto;padding:0 8px;border-radius:2px">${t}</div>`,iconSize:[60,26]})}).addTo(g));
+  rlayers[r.id]={g,b:L.latLngBounds(line)}});
+ $('#layers').innerHTML=GROUPS.map(g=>`<button class="chip" data-g="${esc(g[0])}" aria-pressed="true"><i style="background:${g[1]}"></i>${esc(g[0])}</button>`).join('');
+ $('#rlist').innerHTML=ROUTES.map((r,i)=>`<button class="rbtn" data-route="${r.id}" style="--c:${r.c}" aria-pressed="false"><b>${ROMAN[i]}</b><span>${r.name}<small>${r.km} км · ${r.t} · ${r.n} мест</small></span></button>`).join('');
+ $('#layers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const g=b.dataset.g;active.has(g)?active.delete(g):active.add(g);b.setAttribute('aria-pressed',active.has(g));PTS.forEach((p,i)=>active.has(p.g)?markers[i].addTo(map):markers[i].remove())});
+};
+const showRoute=id=>{if(!map)return;Object.values(rlayers).forEach(x=>x.g.remove());
+ if(curRoute===id){curRoute=null}else{curRoute=id;rlayers[id].g.addTo(map);map.flyToBounds(rlayers[id].b,{padding:[40,40],duration:.8});
+  const i=ROUTES.findIndex(x=>x.id===id),r=ROUTES[i];info.innerHTML=`<span class="g" style="color:${r.c}">● Маршрут ${ROMAN[i]}</span><h4>${r.name}</h4><p class="addr">${r.km} км · ${r.t} пешком · ${r.n} мест</p><p><b>Старт:</b> ${r.from}<br><b>Финиш:</b> ${r.to}</p><p>Нажмите на номер на карте, чтобы прочитать о месте.</p>`}
+ document.querySelectorAll('.rbtn').forEach(b=>b.setAttribute('aria-pressed',b.dataset.route===curRoute));};
+document.addEventListener('click',e=>{const r=e.target.closest('[data-route]');if(r){if(!r.classList.contains('rbtn'))$('#map').scrollIntoView();showRoute(r.dataset.route);return}
+ const g=e.target.closest('.go');if(g){const i=+g.dataset.i;$('#map').scrollIntoView();if(map){if(!active.has(PTS[i].g)){active.add(PTS[i].g);markers[i].addTo(map)}map.flyTo(PTS[i].ll,15,{duration:.8})}showInfo(i)}});
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('overlays.json').then(r=>r.json())]).then(([D,OV])=>{PTS=D.pts;GEOM=D.geom;renderPlaces();initMap(OV)}).catch(()=>{$('#pgrid').innerHTML='<p class="empty">Не удалось загрузить данные.</p>'});
+
+$('#form').addEventListener('submit',e=>{e.preventDefault();$('#fmsg').textContent='Спасибо! Форма пока работает в демонстрационном режиме и сообщения не отправляет.'});
+
+/* living photo: WebGL — Neva ripples and glints, drifting clouds, slow camera */
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cv=$('#photo'),gl=cv.getContext('webgl',{premultipliedAlpha:false});
+const img=new Image();img.src='hero.jpg';
+let mx=0,my=0,heroVis=true;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+new IntersectionObserver(([e])=>{heroVis=e.isIntersecting}).observe($('#top'));
+if(gl)img.onload=()=>{
+ const vs=`attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;v.y=1.-v.y;gl_Position=vec4(p,0,1);}`;
+ const fs=`precision highp float;varying vec2 v;uniform sampler2D t;uniform float T,A;uniform vec2 R,M;
+ float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+ float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+ void main(){
+  float ca=R.x/R.y, s=ca/A; vec2 uv=v;
+  if(s>1.){uv.y=(uv.y-.5)/s+.5;}else{uv.x=(uv.x-.55)*s+.55;}
+  float z=1.06-.02*sin(T*.05); uv=(uv-vec2(.55,.55))/z+vec2(.55,.55)+M*vec2(.012,.006);
+  float W=.705;
+  vec2 q=uv;
+  if(uv.y>W){float d=(uv.y-W)/(1.-W);
+    float w=n(vec2(uv.x*40.,uv.y*120.-T*.9))*2.-1.; float w2=n(vec2(uv.x*90.+T*.3,uv.y*260.))*2.-1.;
+    q.x+=(w*.0025+w2*.001)*(.3+d); q.y+=(w*.0012)*(.3+d);}
+  float sky=1.-smoothstep(.24,.30,uv.y);
+  q.x+=sky*.004*sin(uv.y*9.+T*.15);
+  vec2 cl=vec2(n(vec2(uv.x*3.-T*.04,uv.y*6.)),n(vec2(uv.x*3.+5.-T*.04,uv.y*6.+3.)));
+  q+=sky*(cl-.5)*.012;
+  vec3 c=texture2D(t,clamp(q,0.,1.)).rgb;
+  if(uv.y>W){float d=(uv.y-W)/(1.-W);
+    float g=pow(n(vec2(uv.x*220.+T*.6,uv.y*500.-T*2.)),14.)*1.6*(1.-d*.4); c+=vec3(1.,.9,.7)*g*.55;}
+  float sweep=exp(-pow((uv.x-fract(T*.02)*1.6+.3)*5.,2.))*smoothstep(.45,.58,uv.y)*(1.-smoothstep(.69,.71,uv.y));
+  c+=vec3(1.,.78,.45)*sweep*.07;
+  gl_FragColor=vec4(c,1.);}`;
+ const sh=(ty,src)=>{const s=gl.createShader(ty);gl.shaderSource(s,src);gl.compileShader(s);return s};
+ const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return;
+ gl.useProgram(pr);
+ const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+ const pl=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(pl);gl.vertexAttribPointer(pl,2,gl.FLOAT,false,0,0);
+ const tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,img);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+ const U=k=>gl.getUniformLocation(pr,k),uT=U('T'),uR=U('R'),uM=U('M');gl.uniform1f(U('A'),img.width/img.height);
+ const size=()=>{const d=Math.min(devicePixelRatio,1.75);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;gl.viewport(0,0,cv.width,cv.height)};
+ new ResizeObserver(size).observe(cv);size();
+ let sx=0,sy=0;
+ const draw=t=>{sx+=(mx-sx)*.04;sy+=(my-sy)*.04;gl.uniform1f(uT,t/1000);gl.uniform2f(uR,cv.width,cv.height);gl.uniform2f(uM,sx,sy);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)};
+ if(still)draw(0);else{const loop=t=>{if(heroVis)draw(t);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+};
+
+/* gulls */
+const bc=$('#birds'),bx=bc.getContext('2d');
+const gulls=Array.from({length:5},(_,i)=>({x:Math.random(),y:.12+Math.random()*.2,s:.6+Math.random()*.7,v:.012+Math.random()*.012,ph:Math.random()*6}));
+const bsize=()=>{const d=Math.min(devicePixelRatio,2);bc.width=bc.clientWidth*d;bc.height=bc.clientHeight*d};new ResizeObserver(bsize).observe(bc);bsize();
+const birds=t=>{t/=1000;const W=bc.width,H=bc.height,k=W/1400;bx.clearRect(0,0,W,H);bx.strokeStyle='#1d2a36d0';bx.lineCap='round';
+ gulls.forEach(g=>{const x=((g.x+t*g.v)%1.2-.1)*W,y=(g.y+Math.sin(t*.6+g.ph)*.01)*H,w=14*g.s*k*Math.max(1,devicePixelRatio*.7),f=Math.sin(t*6*g.s+g.ph)*.55;
+  bx.lineWidth=Math.max(1.2,2*g.s*k);bx.beginPath();bx.moveTo(x-w,y-w*f*.6);bx.quadraticCurveTo(x-w*.45,y-w*.35,x,y);bx.quadraticCurveTo(x+w*.45,y-w*.35,x+w,y-w*f*.6);bx.stroke()})};
+if(!still){const bl=t=>{if(heroVis)birds(t);requestAnimationFrame(bl)};requestAnimationFrame(bl)}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
